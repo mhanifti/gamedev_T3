@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dvlyhuf4uyjqv"]
+
+[ext_resource type="Script" uid="uid://ccnt6deyykprd" path="res://scenes/player.gd" id="1_g2els"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_3vyb7"]
+load_path = "res://.godot/imported/player_tilesheet.png-eb1dbf672e55e34defaa2a56451bc703.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
+size = Vector2(62, 96)
+
+[node name="Player" type="CharacterBody2D" unique_id=2089245196]
+script = ExtResource("1_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1778821979]
+texture = SubResource("CompressedTexture2D_3vyb7")
+region_enabled = true
+region_rect = Rect2(9, 14, 63, 96)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1758361723]
+shape = SubResource("RectangleShape2D_g2els")
