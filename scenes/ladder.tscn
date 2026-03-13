@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bl7eunuxax16x"]
+
+[ext_resource type="Script" uid="uid://c3pqt143hfn31" path="res://scenes/ladder.gd" id="1_xb1tl"]
+[ext_resource type="Texture2D" uid="uid://dgnj1kni4n5mt" path="res://assets/kenney_new-platformer-pack-1.1/Sprites/Tiles/Default/ladder_middle.png" id="2_ku54x"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_027jo"]
+size = Vector2(63, 64)
+
+[node name="Ladder" type="Area2D" unique_id=54095191]
+script = ExtResource("1_xb1tl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1305130301]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_027jo")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=687287702]
+texture = ExtResource("2_ku54x")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]
